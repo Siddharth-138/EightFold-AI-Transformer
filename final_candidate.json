@@ -1,0 +1,18 @@
+{
+  "full_name": "Jane Doe",
+  "primary_email": null,
+  "mobile_phone": "+15551234567",
+  "overall_confidence": 1.0,
+  "provenance": [
+    {
+      "field": "full_name",
+      "source": "recruiter_csv",
+      "method": "exact_match"
+    },
+    {
+      "field": "phones",
+      "source": "recruiter_csv",
+      "method": "normalized_E164"
+    }
+  ]
+}

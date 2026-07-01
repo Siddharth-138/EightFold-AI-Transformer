@@ -1,0 +1,2 @@
+full_name,primary_email,mobile_phone,overall_confidence,provenance
+Jane Doe,,+15551234567,1.0,"[{'field': 'full_name', 'source': 'recruiter_csv', 'method': 'exact_match'}, {'field': 'phones', 'source': 'recruiter_csv', 'method': 'normalized_E164'}]"
