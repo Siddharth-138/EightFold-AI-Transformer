@@ -1,0 +1,9 @@
+{
+  "on_missing": "null",
+  "include_confidence": true,
+  "fields": [
+    { "path": "full_name", "type": "string" },
+    { "path": "primary_email", "from": "emails[0]", "type": "string" },
+    { "path": "mobile_phone", "from": "phones[0]", "type": "string" }
+  ]
+}

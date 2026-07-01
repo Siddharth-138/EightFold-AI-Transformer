@@ -1,0 +1,33 @@
+[
+  {
+    "name": "Jane Doe",
+    "bio": "Building scalable backend systems.",
+    "html_url": "https://github.com/janedoe",
+    "repos": 15,
+    "languages": ["Python", "Go", "TypeScript"]
+  },
+  {
+    "name": "J. Smith",
+    "bio": "Data enthusiast.",
+    "html_url": "https://github.com/johnsmith_data",
+    "repos": 42,
+    "languages": ["Python", "R", "SQL"]
+  },
+  {
+    "name": "Alice J.",
+    "html_url": "https://github.com/alicej",
+    "languages": ["JavaScript", "React", "CSS"]
+  },
+  {
+    "name": "Charlie Ghost",
+    "bio": "I only exist on GitHub.",
+    "html_url": "https://github.com/cghost",
+    "repos": 3,
+    "languages": ["Rust", "C++"]
+  },
+  {
+    "name": null,
+    "html_url": null,
+    "languages": []
+  }
+]

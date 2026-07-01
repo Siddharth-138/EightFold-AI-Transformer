@@ -1,0 +1,7 @@
+name,email,phone,current_company,title
+Jane Doe,jane.doe@example.com,(555) 123-4567,TechCorp,Backend Engineer
+John Smith,jsmith@test.com,+1-555-987-6543,Startup Inc,Data Scientist
+Alice Johnson,,555.444.3333,MegaCorp,Frontend Developer
+Bob Tables,bob.tables@drop.com,not-a-number,,
+,,,,,
+Charlie Ghost,charlie@ghost.com,999-999-9999,,
